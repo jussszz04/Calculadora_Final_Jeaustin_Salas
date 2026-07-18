@@ -1,0 +1,53 @@
+﻿body {
+    font-family: Arial;
+    background: #d9ecff;
+}
+
+.contenedor {
+    width: 430px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px gray;
+}
+
+h2 {
+    text-align: center;
+    color: #003366;
+}
+
+.caja {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+}
+
+.boton {
+    padding: 10px;
+    background: #0b5394;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+    .boton:hover {
+        background: #073763;
+    }
+
+.limpiar {
+    grid-column: span 3;
+    padding: 10px;
+    background: #cc0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
